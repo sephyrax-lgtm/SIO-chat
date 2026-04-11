@@ -78,7 +78,7 @@ function App() {
             type="text"
             placeholder="Type your message..."
             value={message}
-            onChange={(e) => setMessage(e.target.value)}
+            onChange={(e) => setMessage(e.target.value)} 
             className="flex-1 border rounded-full px-4 py-2 focus:outline-none"
           />
 

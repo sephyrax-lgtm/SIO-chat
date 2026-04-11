@@ -28,7 +28,7 @@ const Home = () => {
       type="text"
       placeholder="Votre pseudo"
       value={pseudo}
-      onChange={(e) => setPseudo(e.target.value)}
+      onChange={(e) => setPseudo(e.target.value)} 
       className="border rounded-lg p-4 w-full shadow-md bg-gray-700 text-white border-gray-600 focus:outline-none focus:ring-2 focus:ring-blue-500"
     />
     <button 

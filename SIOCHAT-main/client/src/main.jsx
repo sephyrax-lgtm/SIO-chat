@@ -1,5 +1,5 @@
 import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
+import { createRoot } from 'react-dom/client' 
 import React from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './Home.jsx';
@@ -9,10 +9,10 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
     <Routes>
-      <Route path="/" element={<Home />} />
-      <Route path="/App/:pseudo" element={<App />} />
+      <Route path="/" element={<Home />} /> 
+      <Route path="/App/:pseudo" element={<App />} /> 
     </Routes>
-    </BrowserRouter>
+    </BrowserRouter> //
   </StrictMode>
 )
 
